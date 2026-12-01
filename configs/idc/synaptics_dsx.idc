@@ -9,4 +9,3 @@ device.internal = 1
 
 touch.deviceType = touchScreen
 touch.orientation = ORIENTATION_270
-touch.displayId = local:4630947145744978307
